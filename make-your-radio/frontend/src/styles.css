@@ -1,0 +1,47 @@
+.app {
+  padding: 20px;
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: auto;
+}
+
+.box {
+  background: #f4f4f4;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.btn {
+  padding: 8px 14px;
+  background: #1db954;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn.red {
+  background: #e33;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.log {
+  margin-top: 10px;
+  background: #222;
+  color: #0f0;
+  padding: 10px;
+  font-family: monospace;
+  border-radius: 5px;
+  height: 120px;
+  overflow-y: auto;
+}
